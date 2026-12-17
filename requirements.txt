@@ -1,0 +1,10 @@
+# Use your existing GNN environment; keep its torch/DGL/CUDA and sklearn versions.
+# Do not blindly upgrade a working environment, particularly for historical joblib models.
+torch
+dgl
+rdkit
+numpy
+pandas
+scikit-learn
+joblib
+tqdm

@@ -1,0 +1,10 @@
+# Model weights stay local; see README.md and DATA_MAPPING.md for required paths.
+/data/weights/
+
+# Generated inference outputs (keep the directory placeholder).
+/tables/*
+!/tables/.gitkeep
+
+# Python caches.
+__pycache__/
+*.py[cod]
